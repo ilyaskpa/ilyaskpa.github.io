@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — CS Student &amp; Developer</title>
+  <meta name="description" content="Portfolio of Your Name — computer science student." />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181b24;
+      --text: #e8eaf0;
+      --muted: #9aa0b0;
+      --accent: #6d4aff;
+      --border: #262b38;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(15, 17, 23, 0.85);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .container {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+    }
+    nav .logo { font-weight: 700; color: var(--text); text-decoration: none; }
+    nav ul { display: flex; gap: 24px; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    header { padding: 96px 0 72px; }
+    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; }
+    h1 .accent { color: var(--accent); }
+    .tagline { color: var(--muted); font-size: 19px; margin-top: 14px; max-width: 560px; }
+    .btn {
+      display: inline-block; margin-top: 28px;
+      padding: 12px 24px; border-radius: 10px;
+      background: var(--accent); color: #fff;
+      text-decoration: none; font-weight: 600;
+    }
+    .btn.outline {
+      background: transparent; color: var(--text);
+      border: 1px solid var(--border); margin-left: 12px;
+    }
+    .btn:hover { filter: brightness(1.15); }
+
+    /* Sections */
+    section { padding: 56px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 28px; margin-bottom: 24px; }
+
+    /* Skills */
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill {
+      padding: 8px 16px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border);
+      font-size: 14px; color: var(--muted);
+    }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card h3 { font-size: 18px; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 15px; }
+    .card .links { margin-top: 14px; display: flex; gap: 14px; }
+    .card a { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+
+    /* Contact */
+    footer { padding: 48px 0; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      nav ul { gap: 16px; }
+      nav a { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="#" class="logo">YN</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="container">
+    <!-- TODO: Replace everything in ALL CAPS with your details -->
+    <h1>Hi, I'm <span class="accent">YOUR NAME</span>.</h1>
+    <p class="tagline">
+      Computer science student passionate about building things for the web.
+      Currently looking for internship opportunities.
+    </p>
+    <a class="btn" href="#projects">View my work</a>
+    <a class="btn outline" href="#contact">Get in touch</a>
+  </header>
+
+  <section id="about" class="container">
+    <h2>About me</h2>
+    <p>
+      I'm a STUDENT AT YOUR UNIVERSITY studying YOUR DEGREE. I enjoy working on
+      personal projects to learn new technologies — from building small web apps
+      to experimenting with data and automation. Right now I'm focused on
+      deepening my skills in YOUR FOCUS AREA and finding an internship where I
+      can contribute to a real team.
+    </p>
+  </section>
+
+  <section id="skills" class="container">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">HTML &amp; CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">Git &amp; GitHub</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Add / remove to match yours</span>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>Project One</h3>
+        <p>One sentence on what it does and which technologies you used.</p>
+        <div class="links">
+          <a href="#">Live demo →</a>
+          <a href="#">GitHub →</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Project Two</h3>
+        <p>Recruiters love seeing a real problem you solved, so describe that here.</p>
+        <div class="links">
+          <a href="#">Live demo →</a>
+          <a href="#">GitHub →</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Project Three</h3>
+        <p>Copy this card block to add more projects — ideally 3 to 6 total.</p>
+        <div class="links">
+          <a href="#">Live demo →</a>
+          <a href="#">GitHub →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>
+      The fastest way to reach me is by email:
+      <a href="mailto:you@example.com">YOU@EXAMPLE.COM</a>.
+      You can also find me on
+      <a href="#">LinkedIn</a> and <a href="https://github.com/YOUR-USERNAME">GitHub</a>.
+    </p>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Your Name · Built with plain HTML &amp; CSS, hosted on GitHub Pages
+    </div>
+  </footer>
+
+</body>
+</html>
